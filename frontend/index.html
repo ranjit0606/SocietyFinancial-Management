@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SocietyFin — Financial Management System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Sidebar -->
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="brand-icon">SF</div>
+      <div class="brand-text">
+        <span class="brand-name">SocietyFin</span>
+        <span class="brand-sub">Management System</span>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#" class="nav-item active" data-page="dashboard"><span class="nav-icon">⬛</span> Dashboard</a></li>
+      <li><a href="#" class="nav-item" data-page="members"><span class="nav-icon">👥</span> Members</a></li>
+      <li><a href="#" class="nav-item" data-page="payments"><span class="nav-icon">💳</span> Payments</a></li>
+      <li><a href="#" class="nav-item" data-page="dues"><span class="nav-icon">🔔</span> Dues</a></li>
+      <li><a href="#" class="nav-item" data-page="expenses"><span class="nav-icon">📋</span> Expenses</a></li>
+      <li><a href="#" class="nav-item" data-page="loans"><span class="nav-icon">🏦</span> Loans</a></li>
+      <li><a href="#" class="nav-item" data-page="reports"><span class="nav-icon">📊</span> Reports</a></li>
+      <li><a href="#" class="nav-item" data-page="activities"><span class="nav-icon">🕐</span> Activity Log</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <header class="top-bar">
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <div class="top-bar-title" id="pageTitle">Dashboard</div>
+      <div class="top-bar-right">
+        <span class="date-display" id="dateDisplay"></span>
+      </div>
+    </header>
+
+    <div class="page-content" id="pageContent">
+      <!-- Pages loaded here -->
+    </div>
+  </main>
+
+  <!-- Modal Overlay -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <div class="modal-header">
+        <h3 id="modalTitle">Modal</h3>
+        <button class="modal-close" id="modalClose">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/utils.js"></script>
+ <script src="js/modal.js"></script>
+  <script src="js/pages/dashboard.js"></script>
+  <script src="js/pages/members.js"></script>
+  <script src="js/pages/payments.js"></script>
+  <script src="js/pages/dues.js"></script>
+  <script src="js/pages/expenses.js"></script>
+  <script src="js/pages/loans.js"></script>
+  <script src="js/pages/reports.js"></script>
+  <script src="js/pages/activities.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
